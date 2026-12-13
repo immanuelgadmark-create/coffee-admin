@@ -1,0 +1,15 @@
+{
+  "store_info": [
+    { "id": 1, "name": "Coffee R Us", "description": "The go to store for coffee", "phone_number": "555-5555" }
+  ],
+  "coffee": [
+    { "id": 1, "name": "Vanilla Bean", "description": "Medium Roast, nutty flavor", "origin": "Colombia", "price": 10.0 },
+    { "id": 2, "name": "House Blend", "description": "Dark Roast, rich flavor", "origin": "Vietnam", "price": 12.0 },
+    { "id": 3, "name": "Kenya AA", "description": "Bright, citrus notes", "origin": "Kenya", "price": 14.5 },
+    { "id": 4, "name": "Yirgacheffe", "description": "Floral and light", "origin": "Ethiopia", "price": 15.0 },
+    { "id": 5, "name": "Santos", "description": "Chocolatey, low acidity", "origin": "Brazil", "price": 11.0 },
+    { "id": 6, "name": "Sumatra Reserve", "description": "Earthy, full body", "origin": "Indonesia", "price": 13.0 },
+    { "id": 7, "name": "Antigua", "description": "Cocoa and spice", "origin": "Guatemala", "price": 12.5 },
+    { "id": 8, "name": "Tarrazu", "description": "Clean, honey sweetness", "origin": "Costa Rica", "price": 13.5 }
+  ]
+}
